@@ -6,6 +6,12 @@
     "pct": null
   },
   {
+    "date": "2026-08-12",
+    "score": 46805,
+    "tiles": "GRRGRYYGYY",
+    "pct": null
+  },
+  {
     "date": "2026-08-16",
     "score": 75110,
     "tiles": "GYYGGGGYGB",
@@ -111,6 +117,12 @@
     "date": "2026-11-11",
     "score": 66913,
     "tiles": "YGGGGYGGGG",
+    "pct": null
+  },
+  {
+    "date": "2026-11-15",
+    "score": 77896,
+    "tiles": "BYBGBGGGYB",
     "pct": null
   },
   {
