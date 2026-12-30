@@ -1,1 +1,1 @@
-globalThis.TRACKER = {"repository":"CarterLagasse/anthropeum","upstream":"CarterLagasse/anthropeum","branch":"main"};
+globalThis.TRACKER = {"repository":"BrennanLagasse/anthropeum","upstream":"CarterLagasse/anthropeum","branch":"main"};
