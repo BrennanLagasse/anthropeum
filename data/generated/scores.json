@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "date": "2026-11-20",
+    "score": 70873,
+    "tiles": "BYGBBYYRBG",
+    "pct": null
+  },
+  {
+    "date": "2026-11-22",
+    "score": 69385,
+    "tiles": "YGGGYYBGBG",
+    "pct": null
+  },
+  {
+    "date": "2026-11-23",
+    "score": 64517,
+    "tiles": "GGBYBRYYYG",
+    "pct": null
+  },
+  {
+    "date": "2026-11-25",
+    "score": 65345,
+    "tiles": "GBBRGGGGGR",
+    "pct": null
+  },
+  {
+    "date": "2026-11-27",
+    "score": 68078,
+    "tiles": "GGGGBRYYGG",
+    "pct": null
+  },
+  {
+    "date": "2026-12-02",
+    "score": 72614,
+    "tiles": "GGGYBBBYGR",
+    "pct": null
+  },
+  {
+    "date": "2026-12-09",
+    "score": 68191,
+    "tiles": "BYYGBRYBGB",
+    "pct": null
+  },
+  {
+    "date": "2026-12-25",
+    "score": 76481,
+    "tiles": "YGGYBBYGGB",
+    "pct": null
+  }
+]
