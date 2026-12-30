@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-08-16",
+    "score": 75110,
+    "tiles": "GYYGGGGYGB",
+    "pct": null
+  },
+  {
+    "date": "2026-08-20",
+    "score": 74503,
+    "tiles": "GBGYBYYBBB",
+    "pct": null
+  },
+  {
+    "date": "2026-08-23",
+    "score": 76950,
+    "tiles": "BBBYYBGYBY",
+    "pct": null
+  },
+  {
+    "date": "2026-08-29",
+    "score": 68904,
+    "tiles": "GRBGYYYGBG",
+    "pct": null
+  },
+  {
+    "date": "2026-09-10",
+    "score": 68153,
+    "tiles": "GRGBBYRBBY",
+    "pct": null
+  },
+  {
+    "date": "2026-09-13",
+    "score": 80373,
+    "tiles": "BBRGBBGGGB",
+    "pct": null
+  },
+  {
+    "date": "2026-09-18",
+    "score": 73224,
+    "tiles": "GGBGBGBYRB",
+    "pct": null
+  },
+  {
+    "date": "2026-09-19",
+    "score": 62744,
+    "tiles": "YBRBYGYYGG",
+    "pct": null
+  },
+  {
+    "date": "2026-10-03",
+    "score": 64591,
+    "tiles": "GGGYGYYYYB",
+    "pct": null
+  },
+  {
+    "date": "2026-10-19",
+    "score": 75492,
+    "tiles": "YBRGYGBBBB",
+    "pct": null
+  },
+  {
+    "date": "2026-10-23",
+    "score": 76709,
+    "tiles": "BYYYGBGBGG",
+    "pct": null
+  },
+  {
+    "date": "2026-10-24",
+    "score": 71718,
+    "tiles": "BYGGBGYBYY",
+    "pct": null
+  },
+  {
     "date": "2026-10-28",
     "score": 72262,
     "tiles": "BGBYGGYYBY",
