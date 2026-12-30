@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-10-28",
+    "score": 72262,
+    "tiles": "BGBYGGYYBY",
+    "pct": null
+  },
+  {
+    "date": "2026-10-31",
+    "score": 67419,
+    "tiles": "GYBBYGGRYB",
+    "pct": null
+  },
+  {
+    "date": "2026-11-01",
+    "score": 61453,
+    "tiles": "GGGRGGYYGY",
+    "pct": null
+  },
+  {
+    "date": "2026-11-08",
+    "score": 67763,
+    "tiles": "RGGGGGYBYB",
+    "pct": null
+  },
+  {
+    "date": "2026-11-09",
+    "score": 83391,
+    "tiles": "BBGBYYGGBB",
+    "pct": null
+  },
+  {
+    "date": "2026-11-11",
+    "score": 66913,
+    "tiles": "YGGGGYGGGG",
+    "pct": null
+  },
+  {
     "date": "2026-11-20",
     "score": 70873,
     "tiles": "BYGBBYYRBG",
